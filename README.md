@@ -1,5 +1,7 @@
 # Star Raiders II (ZX Spectrum) — разбор и PC-порт на SDL2
 
+![screenshot](assets/shot.png)
+
 Проект содержит:
 
 - `StarRaidersII.SCL` — исходный образ игры (ZX Spectrum / TR-DOS, SCL), который используется для порта.
