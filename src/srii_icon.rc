@@ -1,0 +1,2 @@
+/* Windows executable/taskbar icon for Star Raiders II SDL2 port. */
+1 ICON "assets/srii.ico"
